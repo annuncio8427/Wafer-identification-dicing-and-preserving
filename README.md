@@ -68,9 +68,8 @@ Storage method
 
 
 ## Output to be attached
-A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.
+A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c8d2bea0-d74c-463e-9c5b-48ca34307e17" />
 
-<img width="534" height="374" alt="image" src="https://github.com/user-attachments/assets/154ba3cc-ba7f-4520-9333-a75906d0b5a0" />
 
 
 ## Result
